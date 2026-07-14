@@ -1,0 +1,51 @@
+{
+  "brand": {
+    "name": "Altore Builders",
+    "serviceLine": "Luxury Remodeling & Design",
+    "tagline": "Design. Build. Elevate.",
+    "secondaryTagline": "Built with Purpose. Crafted for Life.",
+    "heroTitle": "Your Vision. Beautifully Built.",
+    "location": "Houston, TX"
+  },
+  "contact": {
+    "phoneDisplay": "(346) 621-2590",
+    "phoneHref": "tel:+13466212590",
+    "address": "10540 Cypress Creek Pkwy, Houston, TX 77070",
+    "website": "https://altorebuilders.com",
+    "instagramHandle": "@altorebuilders",
+    "instagramUrl": "https://www.instagram.com/altorebuilders/"
+  },
+  "colors": {
+    "black": "#090A0B",
+    "charcoal": "#121416",
+    "surface": "#191B1D",
+    "gold": "#C79232",
+    "goldLight": "#E0B35B",
+    "cream": "#F3EEE5",
+    "white": "#FAF8F3",
+    "muted": "#AAA59C"
+  },
+  "assets": {
+    "headerLogo": "/assets/altore/logo-header-160.webp",
+    "mobileLogo": "/assets/altore/logo-mobile-112.png",
+    "footerLogo": "/assets/altore/logo-footer-320.webp",
+    "ogImage": "/assets/altore/og-share-card-1200x630.png",
+    "favicon32": "/assets/altore/favicon-32.png",
+    "appleTouchIcon": "/assets/altore/apple-touch-icon-180.png"
+  },
+  "services": [
+    "Kitchen Remodeling",
+    "Bathroom Remodeling",
+    "Whole-Home Remodeling",
+    "Tub Conversions",
+    "Chimney Restoration",
+    "Custom 3D Design & Planning"
+  ],
+  "process": ["Discover", "Design", "Plan", "Build"],
+  "promotion": {
+    "enabled": true,
+    "headline": "25% Off Labor & Materials",
+    "secondary": "Free Custom 3D Design",
+    "disclaimer": "Limited-time offer. Terms, eligibility, and project requirements may apply. Confirm current availability with Altore Builders."
+  }
+}

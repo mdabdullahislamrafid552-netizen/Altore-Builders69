@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#090A0B"/>
+  <path d="M720 0 L1200 0 L1200 630 L430 630 Z" fill="#121416"/>
+  <path d="M810 0 L1200 0 L1200 630 L520 630 Z" fill="none" stroke="#C79232" stroke-opacity="0.18" stroke-width="2"/>
+  <image x="55" y="105" width="420" height="420" xlink:href="../logo/logo-master-transparent.png"/>
+  <text x="540" y="170" font-family="DejaVu Sans, sans-serif" font-size="18" letter-spacing="5" fill="#E0B35B">LUXURY REMODELING &amp; DESIGN</text>
+  <text x="540" y="265" font-family="DejaVu Serif, serif" font-size="62" fill="#F3EEE5">Your Vision.</text>
+  <text x="540" y="335" font-family="DejaVu Serif, serif" font-size="62" fill="#F3EEE5">Beautifully Built.</text>
+  <text x="544" y="405" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#AAA59C">Thoughtful design · Detailed planning</text>
+  <text x="544" y="440" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#AAA59C">Exceptional craftsmanship</text>
+  <line x1="540" y1="485" x2="1110" y2="485" stroke="#C79232" stroke-opacity="0.55"/>
+  <text x="540" y="535" font-family="DejaVu Sans, sans-serif" font-size="19" letter-spacing="3" fill="#E0B35B">HOUSTON, TX · (346) 621-2590</text>
+</svg>
